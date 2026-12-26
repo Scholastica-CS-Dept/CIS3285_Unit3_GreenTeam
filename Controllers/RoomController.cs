@@ -8,6 +8,7 @@ namespace CIS3285_Unit3Sample_2024.Controllers
         // GET: RoomController
         public ActionResult Index()
         {
+            // Changes for Sprint 2 -- User Story 2B -- Kobe Casey
             return View();
         }
 
@@ -23,6 +24,7 @@ namespace CIS3285_Unit3Sample_2024.Controllers
         public ActionResult Create()
         {
             // Changes Sprint 1 -- I want to create rooms for categorizing conversations -- Mussie
+            // Changes for Sprint 2 -- User Story 2B -- Kobe Casey
             return View();
         }
 
