@@ -14,12 +14,14 @@ namespace CIS3285_Unit3Sample_2024.Controllers
         // GET: MessageController/Details/5
         public ActionResult Details(int id)
         {
+            // Changes for Sprint 1 -- User Story 1B -- Kobe Casey
             return View();
         }
 
         // GET: MessageController/Create
         public ActionResult Create()
         {
+            // Changes for Sprint 1 -- User Story 1B -- Kobe Casey
             return View();
         }
 
@@ -28,6 +30,7 @@ namespace CIS3285_Unit3Sample_2024.Controllers
         [ValidateAntiForgeryToken]
         public ActionResult Create(IFormCollection collection)
         {
+            // Changes for Sprint 1 -- User Story 1B -- Kobe Casey
             try
             {
                 return RedirectToAction(nameof(Index));

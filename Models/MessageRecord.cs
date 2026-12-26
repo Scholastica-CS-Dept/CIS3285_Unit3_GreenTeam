@@ -4,6 +4,7 @@
     {
         public MessageRecord(int roomID, string authorName, string text)
         {
+            // Changes Sprint 1 -- User Story 1B -- Kobe Casey
             // Changes Sprint 1 -- I want to create rooms for categorizing conversations -- Mussie
             RoomID = roomID;
             Text = text;
@@ -25,6 +26,7 @@
 
         public string AuthorName
         {
+            // Changes Sprint 1 -- User Story 1B -- Kobe Casey
             get;
             private set;
         }
